@@ -1,0 +1,33 @@
+{
+  "manuscriptId": "MS-2026-041",
+  "journal": "Journal of Applied Clinical Methods (Demo)",
+  "articleType": "Perspective",
+  "title": "Structured Implementation Frameworks for Time-Critical Acute Care Workflows: A Synthetic Benchmark",
+  "status": "Revision Under Evaluation",
+  "submissionStage": "Round 2 Revision Submitted",
+  "license": "CC BY 4.0",
+  "submittedAt": "2026-09-27T10:15:00.000Z",
+  "revisionDate": "2026-12-01T00:45:39.000Z",
+  "correspondingAuthor": {
+    "name": "Dr. Alex Morgan (Test User)",
+    "affiliation": "Department of Health Systems Research, Example University Medical Center",
+    "orcid": "0000-0000-0000-0001"
+  },
+  "triageChecklist": {
+    "scopeFit": "Pass",
+    "ethicsAndIrbStatement": "Verified",
+    "conflictOfInterestDeclaration": "Verified",
+    "abstractWordCount": 214,
+    "authorshipChangeFormOnFile": true
+  },
+  "peerReviewSummary": {
+    "reviewModel": "Double-Blind Peer Review",
+    "round": 2,
+    "invitationsDispatched": 4,
+    "reportsReceived": 2,
+    "recommendations": [
+      { "reviewerTag": "Reviewer #1", "recommendation": "Major Revision", "status": "Report Submitted" },
+      { "reviewerTag": "Reviewer #3", "recommendation": "Minor Revision", "status": "Report Submitted" }
+    ]
+  }
+}
